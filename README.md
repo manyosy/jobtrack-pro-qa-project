@@ -1,5 +1,5 @@
 # jobtrack-pro-qa-project
-# Hi, I'm CODEBOY 👋
+# Hi, I'm CODEBOY 
 
 ## Software Tester | ISTQB Certified | QA Enthusiast
 
